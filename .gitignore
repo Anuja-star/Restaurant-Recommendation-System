@@ -1,0 +1,4 @@
+Dataset/zomato.csv
+dataenv/
+__pycache__/
+*.pyc
